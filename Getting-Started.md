@@ -54,7 +54,9 @@ seeding the entropy pool will start a reseeding thread which it will begin polli
 been taken since the last seeding and will do a reseed as soon as new entropy bytes are returned.
 The provider will also normally try to prevent RSA keys being used for both signing and encryption.
 This check can be turned off by running the JVM with the property
-org.bouncycastle.rsa.allow_multi_use=true
+
+`org.bouncycastle.rsa.allow_multi_use=true`
+
 There are other configuration properties available, as well as several permissions that can be set if the
 provider is being run under a security manager. Details on this can be found in the appendices of the
 User Guide.
