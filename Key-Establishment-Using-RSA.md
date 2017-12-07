@@ -18,7 +18,7 @@ place in the BC FIPS Java API where a key object is mutable. This is required by
 ideally the MAC key is forcibly erased as soon as it has been recovered and used.
 
 ***
-## Example 39 – OAEP Key Establishment with Key Confirmation
+## OAEP Key Establishment with Key Confirmation
 
 `public static byte[][] initiatorOaepKeyEstablishWithKeyConfirmation(PublicKey rsaPublic)`
 
