@@ -16,3 +16,4 @@
 *  [Key Establishment Using RSA](https://github.com/kanzeparov/CyberSecurity/wiki/Key-Establishment-Using-RSA)
 *  [Diffie Hellman Key Agreement](https://github.com/kanzeparov/CyberSecurity/wiki/Diffie-Hellman-Key-Agreement)
 ### 8. Password Based Encryption and Key Storage
+* [Password Based Encryption](https://github.com/kanzeparov/CyberSecurity/wiki/Password-Based-Encryption)
