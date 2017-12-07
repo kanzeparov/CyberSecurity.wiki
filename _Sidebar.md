@@ -3,4 +3,4 @@
 
 [View on-line](https://www.bouncycastle.org/docs/docs1.5on/index.html)
 
-# [HOME](https://github.com/kanzeparov/CyberSecurity/wiki/CyberSecurity-Library-Documentation)
+# [HOME](https://github.com/kanzeparov/CyberSecurity/wiki)
