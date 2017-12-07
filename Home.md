@@ -10,3 +10,4 @@
 ## 5. Signatures
 *  [The DSA Algorithm](https://github.com/kanzeparov/CyberSecurity/wiki/The-DSA-Algorithm)
 *  [The RSA Algorithm](https://github.com/kanzeparov/CyberSecurity/wiki/The-RSA-Algorithm)
+*  [Elliptic Curve – ECDSA](https://github.com/kanzeparov/CyberSecurity/wiki/Elliptic-Curve-%E2%80%93-ECDSA)
