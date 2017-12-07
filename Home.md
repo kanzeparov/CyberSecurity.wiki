@@ -12,3 +12,6 @@
 *  [The RSA Algorithm](https://github.com/kanzeparov/CyberSecurity/wiki/The-RSA-Algorithm)
 *  [Elliptic Curve – ECDSA](https://github.com/kanzeparov/CyberSecurity/wiki/Elliptic-Curve-%E2%80%93-ECDSA)
 ### 6. [Key Wrapping](https://github.com/kanzeparov/CyberSecurity/wiki/Key-Wrapping)
+### 7. Key Establishment and Agreement
+*  [Key Establishment Using RSA](https://github.com/kanzeparov/CyberSecurity/wiki/Key-Establishment-Using-RSA)
+*  [Diffie Hellman Key Agreement](https://github.com/kanzeparov/CyberSecurity/wiki/Diffie-Hellman-Key-Agreement)
