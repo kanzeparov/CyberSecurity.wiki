@@ -9,7 +9,7 @@ specify the actual curve you want to use and a key pair suitable for that curve 
 In the first example we have just specified the key size required.
 
 ***
-## Example 31 – Key Pair Generation
+## Key Pair Generation
 
 `public static KeyPair generateKeyPair()`
 
@@ -34,7 +34,7 @@ When specifying an actual curve to key pair generation we use the JCA class ECGe
 which just takes the name of the curve to be used as a parameter.
 
 ***
-## Example 32 – Key Pair for a Named Curve
+## Key Pair for a Named Curve
 
 `public static KeyPair generateKeyPairUsingCurveName(String curveName)`
 
@@ -61,7 +61,7 @@ with DSA.
 
 ***
 
-## Example 33 – ECDSA Signing and Verifying
+## ECDSA Signing and Verifying
 
 `public static byte[] generateSignature(PrivateKey ecPrivate, byte[] input)`
 
