@@ -6,7 +6,7 @@ key size of 3072 bits.
 
 
 ***
-## Example 22 – Key Pair Generation
+## Key Pair Generation
 
 `public static KeyPair generateKeyPair()`
 
@@ -39,7 +39,7 @@ the DSA public key algorithm.
 ***
 
 
-## Example 23 – Signing and Verifying
+## Signing and Verifying
 
 `public static byte[] generateSignature(PrivateKey dsaPrivate, byte[] input)`
 
@@ -90,7 +90,7 @@ generation.
 The following example shows how to generate a set of DSA parameters in the BC FIPS APIs.
 
 ***
-## Example 24 – Parameter Generation
+## Parameter Generation
 
 `public static DSAParameterSpec generateParameters()`
 
@@ -118,7 +118,7 @@ Once we have generated our parameters it is easy to start to generate key pairs 
 
 
 ***
-## Example 25 – Generating Key Pairs using Parameters
+## Generating Key Pairs using Parameters
 
 `public static KeyPair generateKeyPairUsingParameters(DSAParameterSpec dsaParameterSpec)`
 
