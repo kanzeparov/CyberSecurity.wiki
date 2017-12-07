@@ -16,7 +16,7 @@ padding mechanisms such as _ISO10126-2, X9.23, ISO7816-4, and TBC_ (trailing bit
 padding.
 
 ***
-**Example 6 – ECB Mode Encryption**
+**ECB Mode Encryption**
 
 `public static byte[] ecbEncrypt(SecretKey key, byte[] data)`
 
@@ -55,7 +55,7 @@ of what the issues are.
 
 ***
 
-**Example 7 – CBC Mode Encryption**
+**CBC Mode Encryption**
 
 `public static byte[][] cbcEncrypt(SecretKey key, byte[] data)`
 
@@ -102,7 +102,7 @@ The most basic block streaming mode is CFB mode.
 
 
 ***
-**Example 8 – CFB Mode Encryption**
+**CFB Mode Encryption**
 
 `public static byte[][] cfbEncrypt(SecretKey key, byte[] data)`
 
@@ -145,7 +145,7 @@ nonce and counter also mean that the cipher stream can be generated in a random 
 
 ***
 
-**Example 9 – CTR Mode Encryption**
+**CTR Mode Encryption**
 
 `public static byte[][] ctrEncrypt(SecretKey key, byte[] data)`
 
@@ -190,7 +190,7 @@ described in RFC 2040, and is the one shown in example 10.
 
 ***
 
-**Example 10 – CBC Mode With Ciphertext Stealing**
+**CBC Mode With Ciphertext Stealing**
 
 `public static byte[][] ctsEncrypt(SecretKey key, byte[] data)`
 
@@ -239,7 +239,7 @@ is a bit more complicated and uses a GCMParameterSpec.
 
 ***
 
-**Example 11 – GCM Mode Encryption**
+**GCM Mode Encryption**
 
 `public static Object[] gcmEncrypt(SecretKey key, byte[] data)`
 
@@ -288,7 +288,7 @@ but in this case makes use of a CBC-MAC for the checksum.
 
 ***
 
-**Example 12 – CCM Mode Encryption**
+**CCM Mode Encryption**
 
 `public static Object[] ccmEncrypt(SecretKey key, byte[] data)`
 
@@ -332,7 +332,7 @@ their use.
 
 ***
 
-**Example 13 – CCM With Associated Data Encryption**
+**CCM With Associated Data Encryption**
 
 `public static Object[] aeadEncrypt(SecretKey key, byte[] data, byte[] associatedData)`
 
