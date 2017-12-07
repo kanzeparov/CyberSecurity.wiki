@@ -1,4 +1,4 @@
-# **CyberSecurity Library Documentation**
+## **CyberSecurity Library Documentation**
 
 
 ### 1. [Technical specification](https://github.com/kanzeparov/CyberSecurity/wiki/Technical-specification)
