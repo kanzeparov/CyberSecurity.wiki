@@ -1,6 +1,3 @@
-## **CyberSecurity Library Documentation**
-
-
 ### 1. [Technical specification](https://github.com/kanzeparov/CyberSecurity/wiki/Technical-specification)
 ### 2. [Getting Started](https://github.com/kanzeparov/CyberSecurity/wiki/Getting-Started)
 ### 3. [Random Numbers](https://github.com/kanzeparov/CyberSecurity/wiki/Random-Numbers)
