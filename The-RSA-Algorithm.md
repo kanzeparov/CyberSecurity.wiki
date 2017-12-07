@@ -15,7 +15,7 @@ the JCA. In the example below we've used the smallest acceptable value for FIPS 
 number is labeled as F4, as it also happens to be the 4th Fermat prime, and has a value of 0x10001.
 
 ***
-## Example 26 – Key Pair Generation
+## Key Pair Generation
 
 `public static KeyPair generateKeyPair()`
 
@@ -43,7 +43,7 @@ The first of the algorithms which we will look is the original PKCS#1.5 format.
 
 
 ***
-## Example 27 – The PKCS#1.5 Signature Format
+## The PKCS#1.5 Signature Format
 
 `public static byte[] generatePkcs1Signature(PrivateKey rsaPrivate, byte[] input)`
 
@@ -92,7 +92,7 @@ used in Java, and that is used in the following example.
 
 
 ***
-## Example 28 – The X9.31 Signature Format
+## The X9.31 Signature Format
 
 `public static byte[] generateX931Signature(PrivateKey rsaPrivate, byte[] input)`
 
@@ -140,7 +140,7 @@ The following example shows the use of RSA PSS.
 
 ***
 
-## Example 29 – The PSS Signature Format
+## The PSS Signature Format
 
 `public static byte[] generatePssSignature(PrivateKey rsaPrivate, byte[] input)`
 
@@ -193,7 +193,7 @@ see in the following example.
 
 ***
 
-## Example 30 – PSS Signatures with Parameters
+## PSS Signatures with Parameters
 
 `public static byte[][] generatePssSignatureWithParameters(PrivateKey rsaPrivate, byte[] input)`
 
