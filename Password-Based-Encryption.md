@@ -11,7 +11,7 @@ these keys in the JCE is via a SecretKeyFactory.
 
 ***
 
-## Example 60 – Password Based Key Generation
+## Password Based Key Generation
 
 `public static SecretKey makePbeKey(char[] password)`
 
