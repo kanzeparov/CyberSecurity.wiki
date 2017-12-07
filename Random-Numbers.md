@@ -35,7 +35,7 @@ nonces.
 
 ***
 
-**Example 1 – Creating a FIPS Approved SecureRandom**
+**Creating a FIPS Approved SecureRandom**
 
 `public static SecureRandom buildDrbg()`
 
@@ -69,7 +69,7 @@ resistance” to true as in the following example.
 
 
 ***
-**Example 2 – Creating a FIPS Approved SecureRandom for Keys**
+**Creating a FIPS Approved SecureRandom for Keys**
 
 `public static SecureRandom buildDrbgForKeys()`
 
@@ -103,7 +103,7 @@ throw an exception if a default has not been provided. A default SecureRandom ca
 CryptoServicesRegistrar.setSecureRandom as shown below.
 
 ***
-**Example 3 – Configuring the Default SecureRandom**
+**Configuring the Default SecureRandom**
 
 `public static void setDefaultDrbg()`
 
@@ -127,5 +127,3 @@ building its own. You can get access to the default JCE SecureRandom by using:
 
 ***
 
-
-***
