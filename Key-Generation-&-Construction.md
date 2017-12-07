@@ -14,7 +14,7 @@ Generating a key in the JCE is quite simple, at its most basic you just provide 
 away you go, as follows:
 
 ***
-**Example 4 – Generating an AES Key**
+**Generating an AES Key**
 
 `public static SecretKey generateKey()`
 
@@ -43,7 +43,7 @@ simplest way to do this in the JCE is by using a SecretKeySpec.
 
 ***
 
-**Example 5 – Key Construction with a SecretKeySpec**
+**Key Construction with a SecretKeySpec**
 
 `public static SecretKey defineKey(byte[] keyBytes)`
 
