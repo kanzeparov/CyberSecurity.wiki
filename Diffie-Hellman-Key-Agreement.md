@@ -12,7 +12,7 @@ algorithm it is very important that everyone agrees on the same domain parameter
 parameters can be generated in a pure JCE fashion as follows.
 
 ***
-## Example 40 – DH Domain Parameter Generation
+## DH Domain Parameter Generation
 `public static DHParameterSpec generateParameters()`
 
 `throws GeneralSecurityException`
@@ -39,7 +39,7 @@ very similar to what is done for DSA.
 
 ***
 
-## Example 41 – DH Key Pair Generation
+## DH Key Pair Generation
 `public static KeyPair generateKeyPair(DHParameterSpec dhParameterSpec)`
 
 `throws GeneralSecurityException`
@@ -61,7 +61,7 @@ a shared secret key.
 
 
 ***
-## Example 42 – Basic DH Key Agreement
+## Basic DH Key Agreement
 
 `public static byte[] initiatorAgreementBasic(PrivateKey initiatorPrivate, PublicKey recipientPublic)`
 
@@ -116,7 +116,7 @@ specifies a KDF construction called the Concatenation KDF, or in our case “CKD
 keying material and the use of the KDF both help mask the secret, randomise the result and allow for as
 much data as is required to be generated (for sensible values of required).
 
-## Example 43 – DH Key Agreement with a KDF
+## DH Key Agreement with a KDF
 
 ***
 
@@ -172,7 +172,7 @@ centric. For a hint have a look at generateSecret().
 
 ***
 
-## Example 44 – DH Key Agreement with Key Confirmation
+## DH Key Agreement with Key Confirmation
 `public static byte[][] initiatorAgreeKeyEstablishWithKeyConfirmation(PrivateKey initiatorPrivate, PublicKey recipientPublic, byte[] userKeyingMaterial)`
 
 `throws GeneralSecurityException`
