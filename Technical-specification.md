@@ -119,7 +119,7 @@ _2) ElGamal_
 
 _3) GOST (Grasshopper) Р 34.12 - 2015_
 
-_4) PKCS 15_
+_4) PKCS 12_
 
 The following libraries will be used in the project:
 
