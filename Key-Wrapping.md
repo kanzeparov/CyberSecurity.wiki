@@ -23,7 +23,7 @@ padding for non-block aligned keys.
 This example shows the use of AES key wrapping, as defined in SP 800-38F.
 
 ***
-## Example 34 – Wrapping without Padding
+## Wrapping without Padding
 `public static byte[] wrapKey(SecretKey key, SecretKey keyToWrap)`
 
 `throws GeneralSecurityException`
@@ -56,7 +56,7 @@ This example shows the use of AES key wrapping with padding, also as defined in 
 
 
 ***
-## Example 35 – Wrapping with Padding
+## Wrapping with Padding
 
 `public static byte[] wrapKeyWithPadding(SecretKey key, SecretKey keyToWrap)`
 
@@ -106,7 +106,7 @@ key material and used to wrap the actual key that is sent. The example below sho
 KW with RSA KEM.
 
 ***
-## Example 38 – RSA KEM Based Key Wrapping
+## RSA KEM Based Key Wrapping
 
 `public static byte[] kemKeyWrap(PublicKey rsaPublic, SecretKey secretKey)`
 
