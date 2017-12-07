@@ -192,3 +192,22 @@ data that was signed has to be passed in to the constructor of the CMSSignedData
 `}`
 ***
 
+We will meet the SignerInfoGeneratorBuilder and SignerInfoVerifierBuilder objects again when we
+look at S/MIME later in this chapter.
+
+Counter signatures are different from regular ones as the process of creating one involves the signature
+of another signer, rather than the data that was signed in the first place. We can see this reflected in the
+first line of the example – a CMSSignedData object is created first, and then the SignerInformation
+object, representing the original signer, is extracted. After that a generator is constructed but given the
+original signer as input instead of data, and then the signer resulting from that is retrieved and added to
+the original signer. Finally a new generator is created to bundle the modified signer and the data
+together and the resulting CMSSignedData object is encoded and returned.
+
+***
+## Generating a CMS Counter Signature
+![](https://cdn1.savepice.ru/uploads/2017/12/7/c5821be082c2003a7d3a56356a22094b-full.png)
+
+***
+You can see verifying a counter signature is a two step process as well, starting with the CMS signed
+data, you find the signer of interest, and then get the counter signatures present on it. After that it is like
+verifying any other CMS signer.
