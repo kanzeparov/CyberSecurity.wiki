@@ -21,7 +21,3 @@
 * [BCFKS KeyStore](https://github.com/kanzeparov/CyberSecurity/wiki/BCFKS-KeyStore)
 * [PKCS#12 KeyStore](https://github.com/kanzeparov/CyberSecurity/wiki/PKCS%2312-KeyStore)
 ### 10. [GOST P 34.12 2015 ("Kuznyechik")](https://github.com/kanzeparov/CyberSecurity/wiki/GOST-P-34.12-2015-(%22Kuznyechik%22))
-### 11. CMS, S/MIME, and TSP
-*  [CMS](https://github.com/kanzeparov/CyberSecurity/wiki/CMS)
-*  [S MIME](https://github.com/kanzeparov/CyberSecurity/wiki/S-MIME)
-*  [Time Stamp Protocol](https://github.com/kanzeparov/CyberSecurity/wiki/Time-Stamp-Protocol)
